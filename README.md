@@ -1,4 +1,4 @@
-# n8n-nodes-nexos-ai
+# @nexos-ai-dev/n8n-nodes-nexos-ai
 
 n8n community node for [nexos.ai](https://nexos.ai): a **nexos.ai Chat Model** sub-node for AI Agent and AI
 Chain workflows. Paste your nexos.ai API key and pick a model. The base URL is built in.

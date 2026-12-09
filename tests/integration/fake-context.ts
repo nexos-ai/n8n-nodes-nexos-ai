@@ -5,7 +5,7 @@ import { vi } from 'vitest';
 export const NODE: INode = {
 	id: 'node-1',
 	name: 'nexos.ai Chat Model',
-	type: 'n8n-nodes-nexos-ai.lmChatNexosAi',
+	type: '@nexos-ai-dev/n8n-nodes-nexos-ai.lmChatNexosAi',
 	typeVersion: 1,
 	position: [0, 0],
 	parameters: {},

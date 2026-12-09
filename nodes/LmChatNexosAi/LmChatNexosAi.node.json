@@ -1,5 +1,5 @@
 {
-	"node": "n8n-nodes-nexos-ai.lmChatNexosAi",
+	"node": "@nexos-ai-dev/n8n-nodes-nexos-ai.lmChatNexosAi",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["AI"],
