@@ -1,0 +1,22 @@
+{
+	"node": "n8n-nodes-nexos-ai.lmChatNexosAi",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["AI"],
+	"subcategories": {
+		"AI": ["Language Models", "Root Nodes"],
+		"Language Models": ["Chat Models (Recommended)"]
+	},
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://docs.nexos.ai/gateway-api/integrations/n8n"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://docs.nexos.ai/gateway-api/integrations/n8n"
+			}
+		]
+	}
+}

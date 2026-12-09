@@ -1,0 +1,73 @@
+{
+	"name": "n8n-nodes-nexos-ai",
+	"version": "0.1.0",
+	"description": "n8n community node for nexos.ai: a chat model for AI Agent and AI Chain workflows, using any model your nexos.ai API key can access.",
+	"license": "MIT",
+	"homepage": "https://github.com/nexos-ai/n8n-nodes-nexos-ai#readme",
+	"bugs": {
+		"url": "https://github.com/nexos-ai/n8n-nodes-nexos-ai/issues"
+	},
+	"keywords": [
+		"n8n-community-node-package",
+		"nexos",
+		"nexos.ai",
+		"llm",
+		"ai",
+		"chat-model"
+	],
+	"author": {
+		"name": "Nexos B.V.",
+		"email": "developer@nexos.ai"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/nexos-ai/n8n-nodes-nexos-ai.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"typecheck": "tsc --noEmit -p tsconfig.test.json",
+		"test": "vitest run",
+		"test:unit": "vitest run tests/unit",
+		"test:integration": "vitest run tests/integration",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/**/*.tsbuildinfo"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"aiNodeSdkVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/NexosAiApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/LmChatNexosAi/LmChatNexosAi.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/ai-node-sdk": "*",
+		"@n8n/backend-network": "*",
+		"@n8n/node-cli": "*",
+		"@types/node": "^22.0.0",
+		"eslint": "9.32.0",
+		"n8n-workflow": "*",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2",
+		"vitest": "^5.1.2"
+	},
+	"peerDependencies": {
+		"@n8n/ai-node-sdk": "*",
+		"n8n-workflow": "*"
+	}
+}
